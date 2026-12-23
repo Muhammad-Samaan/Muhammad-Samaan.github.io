@@ -259,6 +259,10 @@
   .org{color:var(--blue);font-weight:800;margin:3px 0 5px;font-size:16.5px}
   .when{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;color:var(--muted);
     background:var(--surface2);border:1px solid var(--line);padding:4px 12px;border-radius:999px;margin:0 0 14px}
+  .exp-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 30px;margin-top:16px}
+  @media(max-width:720px){.exp-cols{grid-template-columns:1fr;gap:18px}}
+  .exp-cols h3{margin:0;font-size:15.5px;letter-spacing:-.01em;color:var(--ink)}
+  .exp-cols h3 span{color:var(--blue)}
 
   /* Projects */
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -423,7 +427,7 @@
           <ul class="facts">
             <li><span>Location</span><strong>Pakistan</strong></li>
             <li><span>Availability</span><strong>Open to Work</strong></li>
-            <li><span>Experience</span><strong>2 years, Salesforce Admin</strong></li>
+            <li><span>Experience</span><strong>2 years, Salesforce Admin &amp; Developer</strong></li>
             <li><span>Certification</span><strong>Salesforce AI Associate</strong></li>
             <li><span>Trailhead</span><strong>Ranger</strong></li>
             <li><span>Education</span><strong>BS Computer Science (in progress)</strong></li>
@@ -434,7 +438,7 @@
 
     <div class="hero-stats rise" style="--d:.58s">
       <div class="stats-grid">
-        <div class="stat"><b><span data-count="2" data-decimals="0">2</span> years</b><span>Salesforce Admin experience</span></div>
+        <div class="stat"><b><span data-count="2" data-decimals="0">2</span> years</b><span>Salesforce Admin &amp; Developer experience</span></div>
         <div class="stat"><b><span data-count="4" data-decimals="0">4</span></b><span>Featured GitHub projects</span></div>
         <div class="stat"><b>AI Associate</b><span>Salesforce certified · 2024</span></div>
         <div class="stat"><b>Ranger</b><span>Salesforce Trailhead rank</span></div>
@@ -465,7 +469,7 @@
     <h2 class="sec" data-reveal>CRM administration, development,<br>and <span class="grad">data</span> — in one profile.</h2>
     <div class="about-grid">
       <div class="card about-card spot" data-reveal>
-        <p>I’m <strong>Muhammad Samaan Amin (Sami)</strong>, a Salesforce Administrator with <span class="hl">2 years of hands-on experience at Serve IT Pro</span>, working across org configuration, user support, automation, and reporting.</p>
+        <p>I’m <strong>Muhammad Samaan Amin (Sami)</strong>, a Salesforce Administrator &amp; Developer with <span class="hl">2 years of hands-on experience at Serve IT Pro</span>, working across org configuration, user support, automation, reporting, and custom development with Apex and Lightning Web Components.</p>
         <p>Alongside administration, I build on the development side with <strong>Apex, Lightning Web Components, and SOQL</strong>, and I work with <strong>Python, NumPy, and pandas</strong> for data cleaning and analysis. That mix means I can configure the org, automate the process, and make sense of the data behind it.</p>
         <p>I’m currently completing a <strong>BS in Computer Science at Virtual University of Pakistan</strong> and I’m open to work in a role where I can contribute from day one and keep growing as a Salesforce and Python professional.</p>
       </div>
@@ -539,15 +543,33 @@
       <div class="exp">
         <div class="exp-dot" aria-hidden="true"><i></i></div>
         <div>
-          <p class="role">Salesforce Administrator</p>
+          <p class="role">Salesforce Administrator &amp; Developer</p>
           <p class="org">Serve IT Pro</p>
           <p class="when">2 YEARS</p>
-          <p style="color:var(--muted);margin:0 0 8px">Administered and supported the Salesforce org day to day — configuring objects, fields, and page layouts, managing users and security, and keeping data clean and reliable for the team.</p>
-          <ul class="mini-list">
-            <li><span>Built <strong>Flow automations</strong> to reduce manual, repetitive work</span></li>
-            <li><span>Created <strong>reports and dashboards</strong> so the team could track what mattered</span></li>
-            <li><span>Handled <strong>data management</strong> and everyday org support requests</span></li>
-          </ul>
+          <p style="color:var(--muted);margin:0">Worked on both sides of Salesforce implementation at Serve IT Pro — administration and development. I administered and supported the org day to day, and alongside that I implemented custom development work, where I learned and practised building solutions with Apex and Lightning Web Components.</p>
+          <div class="exp-cols">
+            <div>
+              <h3><span>Admin</span> implementation</h3>
+              <ul class="mini-list">
+                <li><span>Configured <strong>objects &amp; fields, page layouts, record types</strong>, and <strong>validation rules</strong></span></li>
+                <li><span>Managed <strong>users, roles, profiles, and permission sets</strong>, keeping org security and access in order</span></li>
+                <li><span>Built <strong>Flow automation</strong> and <strong>approval processes</strong> to reduce manual, repetitive work</span></li>
+                <li><span>Created <strong>reports &amp; dashboards</strong> so the team could track what mattered</span></li>
+                <li><span>Handled <strong>data import/export and data quality</strong> — cleansing, validation, and loading with Data Loader</span></li>
+                <li><span>Provided day-to-day <strong>org support</strong> across <strong>Sales Cloud &amp; Service Cloud</strong></span></li>
+              </ul>
+            </div>
+            <div>
+              <h3><span>Development</span> implementation</h3>
+              <ul class="mini-list">
+                <li><span>Implemented business requirements with <strong>Apex classes &amp; triggers</strong> for custom logic</span></li>
+                <li><span>Built <strong>Lightning Web Components (LWC)</strong> — custom components and pages beyond standard layouts</span></li>
+                <li><span>Wrote <strong>SOQL/SOSL queries</strong> and <strong>CRUD operations</strong> for reliable data handling</span></li>
+                <li><span>Worked on <strong>integrations</strong> — connecting Salesforce with external systems via <strong>REST APIs</strong></span></li>
+                <li><span>Worked on <strong>debugging and testing</strong> to find and fix issues in code and components</span></li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </div>
