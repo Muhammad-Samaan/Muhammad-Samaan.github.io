@@ -263,6 +263,14 @@
   @media(max-width:720px){.exp-cols{grid-template-columns:1fr;gap:18px}}
   .exp-cols h3{margin:0;font-size:15.5px;letter-spacing:-.01em;color:var(--ink)}
   .exp-cols h3 span{color:var(--blue)}
+  .exp-stack{display:grid;gap:14px}
+  .exp-break{padding-block:18px;background:var(--surface2)}
+  .exp-break .role{font-size:17px;color:var(--muted)}
+  .exp-break .when{margin-bottom:6px;background:var(--surface)}
+  .exp-break p:last-child{color:var(--muted);margin:0;font-size:14.5px}
+  .exp-dot.muted i{background:var(--surface);border:3px solid var(--muted);box-shadow:0 0 0 5px var(--surface)}
+  .exp-dot.muted i::after{display:none}
+  .exp-dot.muted::after{background:linear-gradient(180deg,var(--muted),transparent);opacity:.45}
 
   /* Projects */
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -433,7 +441,7 @@
           <ul class="facts">
             <li><span>Location</span><strong>Pakistan</strong></li>
             <li><span>Availability</span><strong>Open to Work</strong></li>
-            <li><span>Experience</span><strong>2 years, Salesforce Admin &amp; Developer</strong></li>
+            <li><span>Experience</span><strong>2 years total, Salesforce Admin &amp; Developer</strong></li>
             <li><span>Certification</span><strong>Salesforce AI Associate</strong></li>
             <li><span>Trailhead</span><strong>Ranger</strong></li>
             <li><span>Education</span><strong>BS Computer Science (in progress)</strong></li>
@@ -444,7 +452,7 @@
 
     <div class="hero-stats rise" style="--d:.58s">
       <div class="stats-grid">
-        <div class="stat"><b><span data-count="2" data-decimals="0">2</span> years</b><span>Salesforce Admin &amp; Developer experience</span></div>
+        <div class="stat"><b><span data-count="2" data-decimals="0">2</span> years</b><span>Total Salesforce Admin &amp; Developer experience</span></div>
         <div class="stat"><b><span data-count="5" data-decimals="0">5</span></b><span>Featured projects</span></div>
         <div class="stat"><b>AI Associate</b><span>Salesforce certified · 2024</span></div>
         <div class="stat"><b>Ranger</b><span>Salesforce Trailhead rank</span></div>
@@ -475,7 +483,7 @@
     <h2 class="sec" data-reveal>CRM administration, development,<br>and <span class="grad">data</span> — in one profile.</h2>
     <div class="about-grid">
       <div class="card about-card spot" data-reveal>
-        <p>I’m <strong>Muhammad Samaan Amin (Sami)</strong>, a Salesforce Administrator &amp; Developer with <span class="hl">2 years of hands-on experience at Serve IT Pro</span>, working across org configuration, user support, automation, reporting, and custom development with Apex and Lightning Web Components.</p>
+        <p>I’m <strong>Muhammad Samaan Amin (Sami)</strong>, a Salesforce Administrator &amp; Developer with <span class="hl">2 years of total hands-on experience</span> across Serve IT Pro and Shah AI Solution, working across org configuration, user support, automation, reporting, integrations, and custom development with Apex and Lightning Web Components.</p>
         <p>Alongside administration, I build on the development side with <strong>Apex, Lightning Web Components, and SOQL</strong>, and I work with <strong>Python, NumPy, and pandas</strong> for data cleaning and analysis. That mix means I can configure the org, automate the process, and make sense of the data behind it.</p>
         <p>I’m currently completing a <strong>BS in Computer Science at Virtual University of Pakistan</strong> and I’m open to work in a role where I can contribute from day one and keep growing as a Salesforce and Python professional.</p>
       </div>
@@ -545,13 +553,42 @@
   <section id="experience">
     <div class="sec-head" data-reveal><span class="sec-index">03 · Experience</span><span class="sec-rule" aria-hidden="true"></span></div>
     <h2 class="sec" data-reveal>Professional <span class="grad">experience</span></h2>
+    <p class="lede" data-reveal><strong>2 years total experience</strong> across two companies — 10 months at Serve IT Pro and 10 months at Shah AI Solution, with a 4-month career break between the two roles.</p>
+    <div class="exp-stack">
+    <div class="card spot" data-reveal>
+      <div class="exp">
+        <div class="exp-dot" aria-hidden="true"><i></i></div>
+        <div>
+          <p class="role">Jr. Salesforce Developer</p>
+          <p class="org">Shah AI Solution, Islamabad</p>
+          <p class="when">MAY 2025 – FEB 2026 · 10 MONTHS</p>
+          <p style="color:var(--muted);margin:0">Custom Salesforce development and integrations — building solutions beyond standard configuration and connecting Salesforce with other systems.</p>
+          <ul class="mini-list" style="margin-top:14px">
+            <li><span>Built custom solutions with <strong>Apex</strong> and <strong>Lightning Web Components (LWC)</strong></span></li>
+            <li><span>Worked on <strong>REST/SOAP API integrations</strong> with external systems</span></li>
+            <li><span>Worked on <strong>Salesforce-to-Salesforce org-to-org integration</strong>, syncing data between orgs</span></li>
+            <li><span>Automated business processes to reduce manual, repetitive work</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="card exp-break" data-reveal>
+      <div class="exp">
+        <div class="exp-dot muted" aria-hidden="true"><i></i></div>
+        <div>
+          <p class="role">Career break</p>
+          <p class="when">JAN 2025 – APR 2025 · 4 MONTHS</p>
+          <p>A short break between roles before joining Shah AI Solution.</p>
+        </div>
+      </div>
+    </div>
     <div class="card spot" data-reveal>
       <div class="exp">
         <div class="exp-dot" aria-hidden="true"><i></i></div>
         <div>
           <p class="role">Salesforce Administrator &amp; Developer</p>
           <p class="org">Serve IT Pro</p>
-          <p class="when">2 YEARS</p>
+          <p class="when">MAR 2024 – DEC 2024 · 10 MONTHS</p>
           <p style="color:var(--muted);margin:0">Worked on both sides of Salesforce implementation at Serve IT Pro — administration and development. I administered and supported the org day to day, and alongside that I implemented custom development work, where I learned and practised building solutions with Apex and Lightning Web Components.</p>
           <div class="exp-cols">
             <div>
@@ -578,6 +615,7 @@
           </div>
         </div>
       </div>
+    </div>
     </div>
   </section>
 
