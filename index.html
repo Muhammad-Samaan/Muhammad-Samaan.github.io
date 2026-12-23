@@ -285,6 +285,7 @@
   .pv-2{background:linear-gradient(130deg,#052e2b,#0b8a7a 58%,#22c58b)}
   .pv-3{background:linear-gradient(130deg,#1e1b4b,#4f46e5 58%,#06a8c7)}
   .pv-4{background:linear-gradient(130deg,#3b0764,#7c3aed 55%,#0176d3)}
+  .pv-5{background:linear-gradient(130deg,#082f49,#0369a1 55%,#0b8a7a)}
   .proj-body{display:flex;flex-direction:column;flex:1;padding:18px 20px 20px;position:relative;z-index:1}
   .proj .lang{align-self:flex-start;font-family:"JetBrains Mono",monospace;font-size:11.5px;font-weight:700;
     color:var(--teal);background:var(--surface2);border:1px solid var(--line);padding:4px 11px;border-radius:999px;margin-bottom:10px}
@@ -295,6 +296,11 @@
   .proj a.repo svg{width:17px;height:17px;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
   .proj a.repo:hover svg{transform:translate(4px,-4px)}
   .proj a.repo:hover{text-decoration:underline;text-underline-offset:4px}
+  .proj.proj-featured{grid-column:1/-1}
+  .proj-featured .proj-visual{height:118px}
+  .proj-featured .glyph svg{width:52px;height:52px;display:block}
+  .proj-featured .flow-viz{margin-top:16px;max-width:520px}
+  .proj-body p strong{color:var(--ink)}
 
   /* Services */
   .service .num{position:absolute;top:14px;right:22px;font-family:"Sora",sans-serif;font-weight:800;font-size:34px;
@@ -439,7 +445,7 @@
     <div class="hero-stats rise" style="--d:.58s">
       <div class="stats-grid">
         <div class="stat"><b><span data-count="2" data-decimals="0">2</span> years</b><span>Salesforce Admin &amp; Developer experience</span></div>
-        <div class="stat"><b><span data-count="4" data-decimals="0">4</span></b><span>Featured GitHub projects</span></div>
+        <div class="stat"><b><span data-count="5" data-decimals="0">5</span></b><span>Featured projects</span></div>
         <div class="stat"><b>AI Associate</b><span>Salesforce certified · 2024</span></div>
         <div class="stat"><b>Ranger</b><span>Salesforce Trailhead rank</span></div>
       </div>
@@ -578,10 +584,24 @@
   <section id="projects">
     <div class="sec-head" data-reveal><span class="sec-index">04 · Projects</span><span class="sec-rule" aria-hidden="true"></span></div>
     <h2 class="sec" data-reveal>Featured <span class="grad">projects</span></h2>
-    <p class="lede" data-reveal>Hands-on work from my GitHub — Python practice, data handling with NumPy, and CRUD operations. Small Python builds also include a QR code generator and a Jarvis-style assistant.</p>
+    <p class="lede" data-reveal>A Salesforce e-commerce build with org-to-org integration, plus hands-on work from my GitHub — Python practice, data handling with NumPy, and CRUD operations. Small Python builds also include a QR code generator and a Jarvis-style assistant.</p>
     <div class="grid2">
+      <article class="card proj proj-featured spot" data-reveal>
+        <div class="proj-visual pv-1" aria-hidden="true"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2.5 3.5h2l2.6 12.2a1.5 1.5 0 0 0 1.47 1.18h7.9a1.5 1.5 0 0 0 1.46-1.13L20 7H6"/></svg></span></div>
+        <div class="proj-body">
+          <span class="lang">Salesforce · LWC · Apex</span>
+          <h3>E-Commerce Website on Salesforce</h3>
+          <p>An e-commerce website built inside a Salesforce org with Lightning Web Components and Apex. It also includes <strong>Salesforce-to-Salesforce integration</strong> — org-to-org sync so cart and data move between the two Salesforce orgs through REST API calls.</p>
+          <div class="flow-viz" aria-hidden="true">
+            <span class="flow-node">Salesforce Org A</span><span class="flow-link"></span>
+            <span class="flow-node">Cart / Data Sync</span><span class="flow-link"></span>
+            <span class="flow-node">Salesforce Org B</span>
+          </div>
+          <ul class="tags"><li>Salesforce</li><li>LWC</li><li>Apex</li><li>SOQL</li><li>Org-to-Org Integration</li><li>REST API</li></ul>
+        </div>
+      </article>
       <article class="card proj spot" data-reveal>
-        <div class="proj-visual pv-1" aria-hidden="true"><span class="glyph">&lt;/&gt;</span></div>
+        <div class="proj-visual pv-2" aria-hidden="true"><span class="glyph">&lt;/&gt;</span></div>
         <div class="proj-body">
           <span class="lang">Python</span>
           <h3>mini-projects</h3>
@@ -592,7 +612,7 @@
         </div>
       </article>
       <article class="card proj spot" data-reveal style="--delay:.1s">
-        <div class="proj-visual pv-2" aria-hidden="true"><span class="glyph">[ ∑ ]</span></div>
+        <div class="proj-visual pv-3" aria-hidden="true"><span class="glyph">[ ∑ ]</span></div>
         <div class="proj-body">
           <span class="lang">Python · NumPy</span>
           <h3>Numpy_practice_Python</h3>
@@ -603,7 +623,7 @@
         </div>
       </article>
       <article class="card proj spot" data-reveal>
-        <div class="proj-visual pv-3" aria-hidden="true"><span class="glyph">⇄</span></div>
+        <div class="proj-visual pv-4" aria-hidden="true"><span class="glyph">⇄</span></div>
         <div class="proj-body">
           <span class="lang">CRUD</span>
           <h3>CRUDoperation</h3>
@@ -614,7 +634,7 @@
         </div>
       </article>
       <article class="card proj spot" data-reveal style="--delay:.1s">
-        <div class="proj-visual pv-4" aria-hidden="true"><span class="glyph">{ }</span></div>
+        <div class="proj-visual pv-5" aria-hidden="true"><span class="glyph">{ }</span></div>
         <div class="proj-body">
           <span class="lang">CRUD Project</span>
           <h3>CRUDproject</h3>
